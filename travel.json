@@ -1,0 +1,46 @@
+{
+    "tripName": "Rome's Cool Trip",
+    "traveler": {
+        "name": "Rome Diaz-Rivero",
+        "contact": {
+            "phone": "314-494-7248",
+            "email": "rdr2711@yahoo.com"
+        }
+    },
+    "destinations": [
+        {
+            "location": "Lima, Peru",
+            "arrivalDate": "2027-12-15",
+            "departureDate": "2027-12-26",
+            "activities": [
+                {
+                    "title": "Meet with Tia Teresa",
+                    "time": "12:00PM"
+                },
+                {
+                    "title": "Go paragliding",
+                    "time": "2:00PM"
+                },
+                {
+                    "title": "Dunebuggy trip",
+                    "time": "1:00PM"
+                }
+            ]
+        },
+        {
+            "location": "Buenos Aires, Argentina",
+            "arrivalDate": "2027-3-12",
+            "departureDate": "2027-3-20",
+            "activities": [
+                {
+                    "title": "View the Tigre River Delta",
+                    "time": "12:00PM"
+                },
+                {
+                    "title": "Tango Performance",
+                    "time": "8:00PM"
+                }
+            ]
+        }
+    ]
+}
